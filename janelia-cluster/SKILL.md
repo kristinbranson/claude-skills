@@ -1,7 +1,6 @@
 ---
 name: janelia-cluster
 description: Running jobs on the Janelia cluster
-allowed-tools: bjobs
 ---
 
 # janelia-cluster
